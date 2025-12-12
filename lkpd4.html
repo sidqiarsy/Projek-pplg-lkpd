@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //lkpd4.1//
+        let pabp = 70
+        let mtk = 82
+        let dpk = 77
+        const rata_rata = (pabp + mtk + dpk) / 3
+        if (rata_rata > 80 && rata_rata <= 100) {
+            console.log("grade A")
+        }
+        else if (rata_rata > 75 && rata_rata < 79) {
+            console.log ("grade B")
+        }
+        else if (rata_rata > 65 && rata_rata < 74) {
+            console.log ("grade C")
+        }
+        else if (rata_rata > 45 && rata_rata < 64) {
+            console.log ("grade D")
+        }
+        else  if (rata_rata > 0 && rata_rata < 44) {
+            console.log ("grade E")
+        }
+        else {
+            console.log ("grade K")
+        }
+
+       //lkpd4.2//
+        let kode = 22505197803
+        let g = Math.floor(kode/10000000000)
+        //untuk dapet yang paling depan//
+        let dd = Math.floor((kode/1000000000) % 100)
+        //untuk mencari nilai 25//
+        let mm = Math.floor((kode/1000000) % 100)
+        //untuk mencari nilai 05/
+        let yyyy = Math.floor((kode / 100)%10000)
+        let nn = Math.floor ((kode % 1000000000)%100)
+
+        switch (mm) {
+            case 1:
+                bulan = "januari";
+            break;
+            case 2:
+                bulan = "februari";
+            break;
+            case 3:
+                bulan = "maret";
+            break;
+            case 4:
+                bulan = "april";
+            break;
+            case 5:
+                bulan = "mei";
+            break;
+            case 6:
+                bulan = "juni";
+            break;
+            case 7:
+                bulan = "juli";
+            break;
+            case 8:
+                bulan = "agustus";
+            break;
+            case 9:
+                bulan = "september"
+            break;
+            case 10:
+                bulan = "oktober";
+            break;
+            case 11:
+                bulan = "november";
+            break;
+            case 12:
+                bulan = "desember";
+            break;
+
+        }
+        console.log ("golongan adalah", g)
+        console.log ("tanggal", dd)
+        console.log ("bulan "+ bulan,  mm)
+        console.log ("no urut", nn)
+
+        //lkpd4.4//
+        let jam = 1
+        let menit = 59
+        let detik = 59
+
+        if (detik + 1 == 60) {
+            detik = 0
+            menit++;
+                if (menit == 60) {
+                    menit = 0
+                    jam++;
+                    if (jam == 24) {
+                        jam = 0;
+                        menit = 0;
+                        detik = 0;
+                    }
+                }
+        }
+        else {
+            detik++;
+        }
+        console.log (`${jam} jam ${menit} menit ${detik} detik`)
+    </script>
+</body>
+</html>
